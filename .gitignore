@@ -1,10 +1,58 @@
-@"
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven generated files
+target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.properties
+credentials.properties
+
+# Database configuration containing passwords
+application.properties
+application-local.properties
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
 venv/
 .venv/
-__pycache__/
-*.pyc
+
+# Environment and secrets
 .env
+.env.*
+!.env.example
+
+# User uploaded files
 uploads/*
 !uploads/.gitkeep
-"@ | Set-Content .gitignore
-config.py
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
